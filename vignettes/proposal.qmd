@@ -2,6 +2,7 @@
 title: "Final Project Proposal"
 author: "Yunwei Zhang"
 date: 2026-11-18
+bibliography: refs.bib
 ---
 
 To: BST260 Teaching Team, Fall 2026
@@ -31,6 +32,8 @@ One difference I noticed is that 'cdcfiremort' uses full state names, while 'cdc
 Do firearm death rates change after a state adopts a restrictive background-check law?
 
 I chose background checks because they are one of the more common law types in the dataset. Between 2015 and 2023, 12 states adopted restrictive background-check laws. Since these years overlap with the firearm death data, I can compare states that adopted these laws with those that did not.
+
+Previous state-level evidence on this question has been largely null. A synthetic control study of four states that adopted comprehensive background checks between 2013 and 2015 (Colorado, Delaware, Oregon, and Washington) found mostly null effects on firearm homicide and suicide rates, and concluded that extending background checks to private transfers alone, as currently implemented, is not sufficient to produce significant state-level reductions in firearm deaths [@Kagawa2023]. My project extends this question to the states that adopted such laws between 2015 and 2023, using the RAND database to define exposure.
 
 ## Study Design
 
@@ -62,6 +65,8 @@ Since the API returns records with different fields, I'll need to clean the data
 
 Is the way an outbreak spreads associated with its severity, measured by the proportion of infected people who are hospitalized?
 
+Waterborne transmission of 17 infectious diseases alone is estimated to cause about 7.15 million illnesses and 118,000 hospitalizations in the United States each year [@Collier2021], so understanding which outbreaks lead to severe illness matters for prevention. Earlier analyses of CDC outbreak surveillance have broken outbreaks down by transmission route; for example, among giardiasis outbreaks from 1971 to 2011, about 75% were waterborne, 16% foodborne, and 2.5% person-to-person [@Adam2016]. I'll extend this kind of comparison across all pathogens and focus on hospitalization as the outcome.
+
 ## Study Design
 
 Each observation will represent one outbreak. I'll include outbreaks with a known transmission mode and hospitalization count.
@@ -85,3 +90,8 @@ Both analyses use observational data, so the results will show associations rath
 For Part 1, only 12 states adopted restrictive background-check laws during the study period, which may limit statistical power. States may also differ in other ways, and some may adopt several gun laws around the same time. The gap between 2005 and 2014 also limits the historical comparisons.
 
 For Part 2, the dataset only includes reported outbreaks, and reporting practices have changed over time. Missing hospitalization and cause information could introduce bias. Outbreak severity also depends on the people affected, which may not be fully captured by the available variables.
+
+# References
+
+::: {#refs}
+:::

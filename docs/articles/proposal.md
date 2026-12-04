@@ -60,6 +60,17 @@ restrictive background-check laws. Since these years overlap with the
 firearm death data, I can compare states that adopted these laws with
 those that did not.
 
+Previous state-level evidence on this question has been largely null. A
+synthetic control study of four states that adopted comprehensive
+background checks between 2013 and 2015 (Colorado, Delaware, Oregon, and
+Washington) found mostly null effects on firearm homicide and suicide
+rates, and concluded that extending background checks to private
+transfers alone, as currently implemented, is not sufficient to produce
+significant state-level reductions in firearm deaths ([Kagawa et al.
+2023](#ref-Kagawa2023)). My project extends this question to the states
+that adopted such laws between 2015 and 2023, using the RAND database to
+define exposure.
+
 ### Study Design
 
 Each observation will represent one state in one year from 2014 to 2024.
@@ -114,6 +125,17 @@ it.
 Is the way an outbreak spreads associated with its severity, measured by
 the proportion of infected people who are hospitalized?
 
+Waterborne transmission of 17 infectious diseases alone is estimated to
+cause about 7.15 million illnesses and 118,000 hospitalizations in the
+United States each year ([Collier et al. 2021](#ref-Collier2021)), so
+understanding which outbreaks lead to severe illness matters for
+prevention. Earlier analyses of CDC outbreak surveillance have broken
+outbreaks down by transmission route; for example, among giardiasis
+outbreaks from 1971 to 2011, about 75% were waterborne, 16% foodborne,
+and 2.5% person-to-person ([Adam et al. 2016](#ref-Adam2016)). I’ll
+extend this kind of comparison across all pathogens and focus on
+hospitalization as the outcome.
+
 ### Study Design
 
 Each observation will represent one outbreak. I’ll include outbreaks
@@ -160,3 +182,20 @@ practices have changed over time. Missing hospitalization and cause
 information could introduce bias. Outbreak severity also depends on the
 people affected, which may not be fully captured by the available
 variables.
+
+## References
+
+Adam, E. A., J. S. Yoder, L. H. Gould, M. C. Hlavsa, and J. W. Gargano.
+2016. “Giardiasis Outbreaks in the United States, 1971–2011.”
+*Epidemiology and Infection* 144 (13): 2790–801.
+<https://doi.org/10.1017/S0950268815003040>.
+
+Collier, Sarah A., Li Deng, Elizabeth A. Adam, et al. 2021. “Estimate of
+Burden and Direct Healthcare Cost of Infectious Waterborne Disease in
+the United States.” *Emerging Infectious Diseases* 27 (1): 140–49.
+<https://doi.org/10.3201/eid2701.190676>.
+
+Kagawa, Rose, Amanda Charbonneau, Christopher McCort, et al. 2023.
+“Effects of Comprehensive Background-Check Policies on Firearm
+Fatalities in 4 States.” *American Journal of Epidemiology* 192 (4):
+539–48. <https://doi.org/10.1093/aje/kwac222>.

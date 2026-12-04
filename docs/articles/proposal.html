@@ -87,6 +87,7 @@
 </h3>
 <p>Do firearm death rates change after a state adopts a restrictive background-check law?</p>
 <p>I chose background checks because they are one of the more common law types in the dataset. Between 2015 and 2023, 12 states adopted restrictive background-check laws. Since these years overlap with the firearm death data, I can compare states that adopted these laws with those that did not.</p>
+<p>Previous state-level evidence on this question has been largely null. A synthetic control study of four states that adopted comprehensive background checks between 2013 and 2015 (Colorado, Delaware, Oregon, and Washington) found mostly null effects on firearm homicide and suicide rates, and concluded that extending background checks to private transfers alone, as currently implemented, is not sufficient to produce significant state-level reductions in firearm deaths <span class="citation" data-cites="Kagawa2023">(<a href="#ref-Kagawa2023" role="doc-biblioref">Kagawa et al. 2023</a>)</span>. My project extends this question to the states that adopted such laws between 2015 and 2023, using the RAND database to define exposure.</p>
 </section><section class="level2"><h3 id="study-design">Study Design<a class="anchor" aria-label="anchor" href="#study-design"></a>
 </h3>
 <p>Each observation will represent one state in one year from 2014 to 2024. I’ll use the 2005 data for descriptive purposes but leave it out of the regression.</p>
@@ -107,6 +108,7 @@
 </section><section class="level2"><h3 id="research-question-1">Research Question<a class="anchor" aria-label="anchor" href="#research-question-1"></a>
 </h3>
 <p>Is the way an outbreak spreads associated with its severity, measured by the proportion of infected people who are hospitalized?</p>
+<p>Waterborne transmission of 17 infectious diseases alone is estimated to cause about 7.15 million illnesses and 118,000 hospitalizations in the United States each year <span class="citation" data-cites="Collier2021">(<a href="#ref-Collier2021" role="doc-biblioref">Collier et al. 2021</a>)</span>, so understanding which outbreaks lead to severe illness matters for prevention. Earlier analyses of CDC outbreak surveillance have broken outbreaks down by transmission route; for example, among giardiasis outbreaks from 1971 to 2011, about 75% were waterborne, 16% foodborne, and 2.5% person-to-person <span class="citation" data-cites="Adam2016">(<a href="#ref-Adam2016" role="doc-biblioref">Adam et al. 2016</a>)</span>. I’ll extend this kind of comparison across all pathogens and focus on hospitalization as the outcome.</p>
 </section><section class="level2"><h3 id="study-design-1">Study Design<a class="anchor" aria-label="anchor" href="#study-design-1"></a>
 </h3>
 <p>Each observation will represent one outbreak. I’ll include outbreaks with a known transmission mode and hospitalization count.</p>
@@ -122,6 +124,19 @@
 <p>Both analyses use observational data, so the results will show associations rather than prove causation.</p>
 <p>For Part 1, only 12 states adopted restrictive background-check laws during the study period, which may limit statistical power. States may also differ in other ways, and some may adopt several gun laws around the same time. The gap between 2005 and 2014 also limits the historical comparisons.</p>
 <p>For Part 2, the dataset only includes reported outbreaks, and reporting practices have changed over time. Missing hospitalization and cause information could introduce bias. Outbreak severity also depends on the people affected, which may not be fully captured by the available variables.</p>
+</section><section class="section level2"><h2 id="references">References<a class="anchor" aria-label="anchor" href="#references"></a>
+</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-Adam2016" class="csl-entry" role="listitem">
+Adam, E. A., J. S. Yoder, L. H. Gould, M. C. Hlavsa, and J. W. Gargano. 2016. <span>“Giardiasis Outbreaks in the <span>United States</span>, 1971–2011.”</span> <em>Epidemiology and Infection</em> 144 (13): 2790–801. <a href="https://doi.org/10.1017/S0950268815003040" class="external-link">https://doi.org/10.1017/S0950268815003040</a>.
+</div>
+<div id="ref-Collier2021" class="csl-entry" role="listitem">
+Collier, Sarah A., Li Deng, Elizabeth A. Adam, et al. 2021. <span>“Estimate of Burden and Direct Healthcare Cost of Infectious Waterborne Disease in the <span>United States</span>.”</span> <em>Emerging Infectious Diseases</em> 27 (1): 140–49. <a href="https://doi.org/10.3201/eid2701.190676" class="external-link">https://doi.org/10.3201/eid2701.190676</a>.
+</div>
+<div id="ref-Kagawa2023" class="csl-entry" role="listitem">
+Kagawa, Rose, Amanda Charbonneau, Christopher McCort, et al. 2023. <span>“Effects of Comprehensive Background-Check Policies on Firearm Fatalities in 4 States.”</span> <em>American Journal of Epidemiology</em> 192 (4): 539–48. <a href="https://doi.org/10.1093/aje/kwac222" class="external-link">https://doi.org/10.1093/aje/kwac222</a>.
+</div>
+</div>
 </section><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
