@@ -1,13 +1,17 @@
-# finalproject
+# BST260 Final Project
 
-This repository contains my final project for BST260 (Fall 2026).
+Yunwei Zhang | Fall 2026
 
-The project includes two analyses using public health datasets:
+I used this project to look at two public health questions with datasets from class. The first asks whether firearm death rates changed around the time states adopted more restrictive background-check laws. The second compares hospitalization rates in reported outbreaks that spread through food, water, or person-to-person contact.
 
-1. **Background-check laws and firearm deaths:** Examining whether restrictive state background-check laws are associated with changes in firearm death rates using RAND firearm legislation data and CDC mortality data.
+## Read the analyses
 
-2. **Outbreak severity by transmission mode:** Exploring whether foodborne, waterborne, and person-to-person outbreaks differ in hospitalization rates using CDC outbreak data.
+- [Background-check laws and firearm mortality](articles/firearm_laws.html): State-level firearm death rates from the CDC and law records from RAND, 2014–2024.
+- [Outbreak transmission and hospitalization](articles/outbreak_severity.html): CDC outbreak records and reported hospitalization rates by transmission mode.
+- [My original proposal](articles/proposal.html): The questions I started with and the analysis plan.
 
-The project includes data cleaning, descriptive statistics, statistical analyses, and visualizations. Results and limitations will be documented in separate vignettes.
+Each analysis includes the data source, cleaning steps, figures, results, and limitations. These are observational data, so the comparisons cannot tell us whether a law or transmission route caused a particular outcome.
 
-**Project website:** https://sherryzyw0120.github.io/finalproject/
+## Code and data
+
+The datasets and analysis code are available in the [GitHub repository](https://github.com/sherryzyw0120/finalproject). The data are stored in `data/`, and the analyses are in `vignettes/`.

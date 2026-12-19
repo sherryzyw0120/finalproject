@@ -1,3 +1,11 @@
 url: https://sherryzyw0120.github.io/finalproject
 template:
   bootstrap: 5
+articles:
+  - title: Analyses
+    contents:
+      - firearm_laws
+      - outbreak_severity
+  - title: Project planning
+    contents:
+      - proposal

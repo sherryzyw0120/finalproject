@@ -32,14 +32,7 @@
     <div id="navbar" class="collapse navbar-collapse ms-3">
       <ul class="navbar-nav me-auto">
 <li class="nav-item"><a class="nav-link" href="reference/index.html">Reference</a></li>
-<li class="nav-item dropdown">
-  <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
-  <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
-<li><a class="dropdown-item" href="articles/instructions.html">Instructions for BST260 projects, 2026</a></li>
-    <li><a class="dropdown-item" href="articles/proposal.html">Final Project Proposal</a></li>
-    <li><a class="dropdown-item" href="articles/stubs.html">Stubs for BST260 projects, 2026</a></li>
-  </ul>
-</li>
+<li class="nav-item"><a class="nav-link" href="articles/index.html">Articles</a></li>
       </ul>
 <ul class="navbar-nav">
 <li class="nav-item"><form class="form-inline" role="search">
@@ -54,16 +47,28 @@
 </nav><div class="container template-home">
 <div class="row">
   <main id="main" class="col-md-9"><div class="section level1">
-<div class="page-header"><h1 id="finalproject">finalproject<a class="anchor" aria-label="anchor" href="#finalproject"></a>
+<div class="page-header"><h1 id="bst260-final-project">BST260 Final Project<a class="anchor" aria-label="anchor" href="#bst260-final-project"></a>
 </h1></div>
-<p>This repository contains my final project for BST260 (Fall 2026).</p>
-<p>The project includes two analyses using public health datasets:</p>
-<ol style="list-style-type: decimal">
-<li><p><strong>Background-check laws and firearm deaths:</strong> Examining whether restrictive state background-check laws are associated with changes in firearm death rates using RAND firearm legislation data and CDC mortality data.</p></li>
-<li><p><strong>Outbreak severity by transmission mode:</strong> Exploring whether foodborne, waterborne, and person-to-person outbreaks differ in hospitalization rates using CDC outbreak data.</p></li>
-</ol>
-<p>The project includes data cleaning, descriptive statistics, statistical analyses, and visualizations. Results and limitations will be documented in separate vignettes.</p>
-<p><strong>Project website:</strong> <a href="https://sherryzyw0120.github.io/finalproject/" class="uri">https://sherryzyw0120.github.io/finalproject/</a></p>
+<p>Yunwei Zhang | Fall 2026</p>
+<p>I used this project to look at two public health questions with datasets from class. The first asks whether firearm death rates changed around the time states adopted more restrictive background-check laws. The second compares hospitalization rates in reported outbreaks that spread through food, water, or person-to-person contact.</p>
+<div class="section level2">
+<h2 id="read-the-analyses">Read the analyses<a class="anchor" aria-label="anchor" href="#read-the-analyses"></a>
+</h2>
+<ul>
+<li>
+<a href="articles/firearm_laws.html">Background-check laws and firearm mortality</a>: State-level firearm death rates from the CDC and law records from RAND, 2014–2024.</li>
+<li>
+<a href="articles/outbreak_severity.html">Outbreak transmission and hospitalization</a>: CDC outbreak records and reported hospitalization rates by transmission mode.</li>
+<li>
+<a href="articles/proposal.html">My original proposal</a>: The questions I started with and the analysis plan.</li>
+</ul>
+<p>Each analysis includes the data source, cleaning steps, figures, results, and limitations. These are observational data, so the comparisons cannot tell us whether a law or transmission route caused a particular outcome.</p>
+</div>
+<div class="section level2">
+<h2 id="code-and-data">Code and data<a class="anchor" aria-label="anchor" href="#code-and-data"></a>
+</h2>
+<p>The datasets and analysis code are available in the <a href="https://github.com/sherryzyw0120/finalproject" class="external-link">GitHub repository</a>. The data are stored in <code>data/</code>, and the analyses are in <code>vignettes/</code>.</p>
+</div>
 </div>
   </main><aside class="col-md-3"><div class="links">
 <h2 data-toc-skip>Links</h2>
