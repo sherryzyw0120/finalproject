@@ -6,9 +6,9 @@ I used this project to look at two public health questions with datasets from cl
 
 ## Read the analyses
 
-- [Background-check laws and firearm mortality](articles/firearm_laws.html): State-level firearm death rates from the CDC and law records from RAND, 2014–2024.
-- [Outbreak transmission and hospitalization](articles/outbreak_severity.html): CDC outbreak records and reported hospitalization rates by transmission mode.
-- [My original proposal](articles/proposal.html): The questions I started with and the analysis plan.
+- [Background-check laws and firearm mortality](https://sherryzyw0120.github.io/finalproject/articles/firearm_laws.html): State-level firearm death rates from the CDC and law records from RAND, 2014–2024.
+- [Outbreak transmission and hospitalization](https://sherryzyw0120.github.io/finalproject/articles/outbreak_severity.html): CDC outbreak records and reported hospitalization rates by transmission mode.
+- [My original proposal](https://sherryzyw0120.github.io/finalproject/articles/proposal.html): The questions I started with and the analysis plan.
 
 Each analysis includes the data source, cleaning steps, figures, results, and limitations. These are observational data, so the comparisons cannot tell us whether a law or transmission route caused a particular outcome.
 
