@@ -1,4 +1,4 @@
-# BST260 Final Project
+# finalproject
 
 Yunwei Zhang | Fall 2026
 
